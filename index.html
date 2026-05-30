@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biswajit Pati — Full Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=Fraunces:ital,wght@0,300;0,600;0,900;1,300;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="canvas"></canvas>
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-logo">BP</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button onclick="openModal()" class="nav-cta"><span>Hire Me</span></button>
+</nav>
+
+<!-- HIRE ME MODAL -->
+<div class="modal-overlay" id="modal" onclick="closeOnOverlay(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-eyebrow">Let's Connect</div>
+    <h2 class="modal-title">Hire <em>Biswajit</em></h2>
+    <p class="modal-sub">Open to full-stack roles, freelance projects, and collaborations. Reach out directly or drop a message below!</p>
+    <div class="modal-contacts">
+      <a href="mailto:biswajitpatti14@gmail.com" class="modal-contact-link">
+        <div class="mc-icon">✉</div>
+        <div class="mc-info">
+          <div class="mc-lbl">Email</div>
+          <div class="mc-val">biswajitpatti14@gmail.com</div>
+        </div>
+        <div class="mc-arr">→</div>
+      </a>
+      <a href="https://wa.me/918260701907" target="_blank" class="modal-contact-link">
+        <div class="mc-icon">📱</div>
+        <div class="mc-info">
+          <div class="mc-lbl">WhatsApp</div>
+          <div class="mc-val">+91 82607 01907</div>
+        </div>
+        <div class="mc-arr">→</div>
+      </a>
+    </div>
+    <div class="modal-divider"><span>or send a message</span></div>
+    <div class="modal-form">
+      <input class="modal-input" type="text" id="m-name" placeholder="Your Name" />
+      <input class="modal-input" type="email" id="m-email" placeholder="Your Email" />
+      <textarea class="modal-textarea" id="m-msg" placeholder="Your message..."></textarea>
+      <button class="modal-send" onclick="sendMsg()"><span>Send Message →</span></button>
+      <div class="modal-success" id="m-success">✔ Message sent! I'll get back to you soon.</div>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-eyebrow">Available for Work</div>
+      <h1 class="hero-name">
+        Biswajit<br>
+        <em>Pati.</em>
+      </h1>
+      <p class="hero-tagline">
+        <strong>Full-Stack Developer</strong> — building end-to-end digital experiences with Java, Python & modern web technologies. Passionate about clean code, scalable systems, and real-world impact.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-gold"><span>View Projects</span> <span>→</span></a>
+        <a href="https://github.com/Bubu-1423" target="_blank" class="btn-ghost">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/biswajit-pati-0a0b28284" target="_blank" class="btn-ghost">LinkedIn ↗</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card">
+        <div class="hero-card-title">
+          <span class="status-dot"></span>Open to Opportunities
+        </div>
+        <div class="skill-orbit">
+          <span class="orbit-chip lit">Java</span>
+          <span class="orbit-chip lit">Python</span>
+          <span class="orbit-chip lit">JavaScript</span>
+          <span class="orbit-chip">Node.js</span>
+          <span class="orbit-chip">HTML5</span>
+          <span class="orbit-chip">CSS3</span>
+          <span class="orbit-chip">SQL</span>
+          <span class="orbit-chip">SQLite</span>
+          <span class="orbit-chip">REST APIs</span>
+          <span class="orbit-chip">Git</span>
+          <span class="orbit-chip">GitHub</span>
+          <span class="orbit-chip">Express</span>
+        </div>
+        <div class="hero-stats-row">
+          <div class="hstat">
+            <div class="hstat-n">3+</div>
+            <div class="hstat-l">Projects</div>
+          </div>
+          <div class="hstat">
+            <div class="hstat-n">4</div>
+            <div class="hstat-l">Years Study</div>
+          </div>
+          <div class="hstat">
+            <div class="hstat-n">5+</div>
+            <div class="hstat-l">Languages</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="reveal">
+    <div class="sec-label">About Me</div>
+    <h2 class="sec-title">Passionate Dev, <em>Problem Solver.</em></h2>
+    <div class="sec-rule"></div>
+  </div>
+  <div class="about-wrap">
+    <div class="about-vis reveal">
+      <div class="about-frame">
+        <div class="about-corner ac-tl"></div>
+        <div class="about-corner ac-br"></div>
+        <div class="avatar-bg">
+          <div class="avatar-inner">BP</div>
+        </div>
+        <div class="about-badge">Full Stack Dev</div>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <p>I'm a <strong>Full-Stack Developer</strong> with hands-on experience in building real-world applications from scratch. My journey spans both Java and Python ecosystems, with strong skills in backend architecture and database design.</p>
+      <p>In Java, I've worked deeply with <strong>OOP, Collections, JDBC</strong> and backend fundamentals. On the Python side, I bring experience in <strong>application development, scripting, and problem-solving</strong>. I also build full-stack web apps using <strong>Node.js, Express, and REST APIs</strong>.</p>
+      <p>I believe great software is built on <strong>clean logic, solid architecture</strong>, and an obsessive attention to reliability. My goal is to contribute to real-world teams and deliver elegant, scalable solutions.</p>
+      <div class="about-badges">
+        <span class="a-badge">Clean Code</span>
+        <span class="a-badge">Fast Learner</span>
+        <span class="a-badge">Team Player</span>
+        <span class="a-badge">Self-Starter</span>
+        <span class="a-badge">Problem Solver</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="reveal">
+    <div class="sec-label">Expertise</div>
+    <h2 class="sec-title">Skills & <em>Technologies</em></h2>
+    <div class="sec-rule"></div>
+  </div>
+  <div class="skills-wrap">
+    <div class="sk-card reveal">
+      <span class="sk-icon">&lt;/&gt;</span>
+      <div class="sk-name">Languages</div>
+      <div class="sk-items">Java<br>Python<br>JavaScript</div>
+      <div class="sk-bar"><div class="sk-fill" data-w="85"></div></div>
+    </div>
+    <div class="sk-card reveal">
+      <span class="sk-icon">◈</span>
+      <div class="sk-name">Frontend</div>
+      <div class="sk-items">HTML5<br>CSS3<br>JavaScript</div>
+      <div class="sk-bar"><div class="sk-fill" data-w="78"></div></div>
+    </div>
+    <div class="sk-card reveal">
+      <span class="sk-icon">▲</span>
+      <div class="sk-name">Backend</div>
+      <div class="sk-items">Node.js<br>Express<br>REST APIs</div>
+      <div class="sk-bar"><div class="sk-fill" data-w="80"></div></div>
+    </div>
+    <div class="sk-card reveal">
+      <span class="sk-icon">■</span>
+      <div class="sk-name">Database</div>
+      <div class="sk-items">SQL<br>SQLite<br>MySQL</div>
+      <div class="sk-bar"><div class="sk-fill" data-w="75"></div></div>
+    </div>
+    <div class="sk-card reveal">
+      <span class="sk-icon">◆</span>
+      <div class="sk-name">Tools</div>
+      <div class="sk-items">Git & GitHub<br>VS Code<br>Android Studio</div>
+      <div class="sk-bar"><div class="sk-fill" data-w="88"></div></div>
+    </div>
+  </div>
+  <div class="soft-row reveal">
+    <span class="soft-pill">Problem Solving</span>
+    <span class="soft-pill">Communication</span>
+    <span class="soft-pill">Teamwork</span>
+    <span class="soft-pill">Strategic Thinking</span>
+    <span class="soft-pill">Quick Learner</span>
+    <span class="soft-pill">Attention to Detail</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="reveal">
+    <div class="sec-label">My Work</div>
+    <h2 class="sec-title">Featured <em>Projects</em></h2>
+    <div class="sec-rule"></div>
+  </div>
+  <div class="proj-grid">
+
+    <!-- Chess Game -->
+    <div class="proj-card reveal">
+      <div class="proj-glow"></div>
+      <div class="proj-num">01</div>
+      <div class="proj-tag">JavaScript · Game</div>
+      <h3 class="proj-title">Chess Master</h3>
+      <p class="proj-desc">An interactive chess game with complete rule validation, dynamic UI for real-time gameplay experience, and a scalable structure for future multiplayer and AI enhancements.</p>
+      <div class="proj-tech">
+        <span class="tech-tag">JavaScript</span>
+        <span class="tech-tag">HTML5</span>
+        <span class="tech-tag">CSS3</span>
+      </div>
+      <div class="proj-links">
+        <a href="https://github.com/Bubu-1423/chess-master" target="_blank" rel="noopener noreferrer" class="p-link git">GitHub ↗</a>
+        <a href="https://chess-master-x81k.onrender.com" target="_blank" rel="noopener noreferrer" class="p-link live">Live Demo ↗</a>
+      </div>
+    </div>
+
+    <!-- Restaurant Management -->
+    <div class="proj-card reveal">
+      <div class="proj-glow"></div>
+      <div class="proj-num">02</div>
+      <div class="proj-tag">Full Stack · Web App</div>
+      <h3 class="proj-title">Restaurant Management System</h3>
+      <p class="proj-desc">A full-stack web app using Node.js, Express, and SQLite for digital order and menu management. Includes REST APIs and authentication for secure, efficient data handling.</p>
+      <div class="proj-tech">
+        <span class="tech-tag">Node.js</span>
+        <span class="tech-tag">Express</span>
+        <span class="tech-tag">SQLite</span>
+        <span class="tech-tag">REST API</span>
+      </div>
+      <div class="proj-links">
+        <a href="https://github.com/Bubu-1423/Restaurant-management-system-" target="_blank" rel="noopener noreferrer" class="p-link git">GitHub ↗</a>
+        <a href="https://restaurant-management-system-syax.onrender.com" target="_blank" rel="noopener noreferrer" class="p-link live">Live Demo ↗</a>
+      </div>
+    </div>
+
+    <!-- Hospital Management -->
+    <div class="proj-card reveal">
+      <div class="proj-glow"></div>
+      <div class="proj-num">03</div>
+      <div class="proj-tag">Full Stack · Healthcare</div>
+      <h3 class="proj-title">Hospital Management System</h3>
+      <p class="proj-desc">A comprehensive hospital management platform for handling patient records, appointments, staff operations, and billing — designed for reliability and ease of use in clinical environments.</p>
+      <div class="proj-tech">
+        <span class="tech-tag">Java</span>
+        <span class="tech-tag">SQL</span>
+        <span class="tech-tag">JDBC</span>
+        <span class="tech-tag">Backend</span>
+      </div>
+      <div class="proj-links">
+        <a href="https://github.com/Bubu-1423/H-M-S" target="_blank" rel="noopener noreferrer" class="p-link git">GitHub ↗</a>
+        <a href="https://bubu-1423.github.io/H-M-S/" target="_blank" rel="noopener noreferrer" class="p-link live">Live Demo ↗</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="reveal">
+    <div class="sec-label">Academic Background</div>
+    <h2 class="sec-title">My <em>Education</em></h2>
+    <div class="sec-rule"></div>
+  </div>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-year">2021 — 2025</div>
+      <div class="tl-degree">B.Tech — Computer Science & Engineering</div>
+      <div class="tl-school">Konark Institute of Science and Technology (BPUT)</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-year">2021</div>
+      <div class="tl-degree">12th Grade — Science Stream</div>
+      <div class="tl-school">Newstar +2 Science Private College</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-year">2018</div>
+      <div class="tl-degree">10th Standard</div>
+      <div class="tl-school">S.A.I.E.C Matrubihar, Kalupadaghat</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-wrap">
+    <div class="contact-text reveal">
+      <div class="sec-label">Get In Touch</div>
+      <h2 class="sec-title">Let's Build <em>Something Great.</em></h2>
+      <div class="sec-rule"></div>
+      <p class="contact-sub">I'm a motivated CS graduate eager to start my professional journey. Open to entry-level full-stack roles where I can apply my skills, collaborate with experienced teams, and deliver real value.</p>
+    </div>
+    <div class="contact-cards reveal">
+      <a href="mailto:biswajitpatti14@gmail.com" class="c-card">
+        <div class="c-icon">✉</div>
+        <div class="c-info">
+          <div class="c-lbl">Email</div>
+          <div class="c-val">biswajitpatti14@gmail.com</div>
+        </div>
+        <div class="c-arr">→</div>
+      </a>
+      <a href="https://www.linkedin.com/in/biswajit-pati-0a0b28284" target="_blank" class="c-card">
+        <div class="c-icon">👔</div>
+        <div class="c-info">
+          <div class="c-lbl">LinkedIn</div>
+          <div class="c-val">biswajit-pati-0a0b28284</div>
+        </div>
+        <div class="c-arr">→</div>
+      </a>
+      <a href="https://github.com/Bubu-1423" target="_blank" class="c-card">
+        <div class="c-icon">⌥</div>
+        <div class="c-info">
+          <div class="c-lbl">GitHub</div>
+          <div class="c-val">github.com/Bubu-1423</div>
+        </div>
+        <div class="c-arr">→</div>
+      </a>
+      <a href="https://wa.me/918260701907" target="_blank" class="c-card">
+        <div class="c-icon">📱</div>
+        <div class="c-info">
+          <div class="c-lbl">WhatsApp</div>
+          <div class="c-val">+91 82607 01907</div>
+        </div>
+        <div class="c-arr">→</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="f-logo">Biswajit Pati</span>
+  <span class="f-copy">© 2025 — Full Stack Developer</span>
+  <span class="f-craft">Crafted with precision ✦</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
